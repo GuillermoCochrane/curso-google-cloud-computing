@@ -8,7 +8,7 @@ Guillermo Giambastiani
 [Les damos la bienvenida!!!](https://campusnorte.aulavirtual.unc.edu.ar/mod/forum/discuss.php?d=1721)
 [Temas antiguos ...](https://campusnorte.aulavirtual.unc.edu.ar/mod/forum/view.php?f=1368)
 
-![Banner](./img/Header%20Campus.jpg)
+![Banner](./img/header_campus.jpg)
 
 ---
 
